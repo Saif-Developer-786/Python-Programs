@@ -1,0 +1,26 @@
+0000000000000000000000000000000000000000 f3a2cfcb43600a2f1567aaadbc74c565e168e8cd Saif-Developer-786 <saifjamadar020@gmail.com> 1790494231 +0530	commit (initial): Testing Git
+f3a2cfcb43600a2f1567aaadbc74c565e168e8cd 0000000000000000000000000000000000000000 Saif-Developer-786 <saifjamadar020@gmail.com> 1790494435 +0530	Branch: renamed refs/heads/main to refs/heads/main
+f3a2cfcb43600a2f1567aaadbc74c565e168e8cd f3a2cfcb43600a2f1567aaadbc74c565e168e8cd Saif-Developer-786 <saifjamadar020@gmail.com> 1790494435 +0530	Branch: renamed refs/heads/main to refs/heads/main
+f3a2cfcb43600a2f1567aaadbc74c565e168e8cd 964ec1c43ff68e0688fa52313f1384def904c517 Saif-Developer-786 <saifjamadar020@gmail.com> 1790509730 +0530	commit: Created a Password Checker Module
+964ec1c43ff68e0688fa52313f1384def904c517 54e7bf665135d191539e0e3bdffa054bb659f74a Saif-Developer-786 <saifjamadar020@gmail.com> 1791020527 +0530	commit: Projects related import
+54e7bf665135d191539e0e3bdffa054bb659f74a 0ad8fe21ba63718e06cb0e9d42f44aa5d57ccd12 Saif-Developer-786 <saifjamadar020@gmail.com> 1791649823 +0530	commit: Implemented Menu
+0ad8fe21ba63718e06cb0e9d42f44aa5d57ccd12 2310bcb00ab2580aab9fdce637d339ace305f67e Saif-Developer-786 <saifjamadar020@gmail.com> 1791649961 +0530	commit: Implemented Menu
+2310bcb00ab2580aab9fdce637d339ace305f67e 0000000000000000000000000000000000000000 Saif-Developer-786 <saifjamadar020@gmail.com> 1791650026 +0530	Branch: renamed refs/heads/main to refs/heads/main
+2310bcb00ab2580aab9fdce637d339ace305f67e 2310bcb00ab2580aab9fdce637d339ace305f67e Saif-Developer-786 <saifjamadar020@gmail.com> 1791650026 +0530	Branch: renamed refs/heads/main to refs/heads/main
+2310bcb00ab2580aab9fdce637d339ace305f67e 0000000000000000000000000000000000000000 Saif-Developer-786 <saifjamadar020@gmail.com> 1791650055 +0530	Branch: renamed refs/heads/main to refs/heads/main
+2310bcb00ab2580aab9fdce637d339ace305f67e 2310bcb00ab2580aab9fdce637d339ace305f67e Saif-Developer-786 <saifjamadar020@gmail.com> 1791650055 +0530	Branch: renamed refs/heads/main to refs/heads/main
+2310bcb00ab2580aab9fdce637d339ace305f67e df4dbde9d5baedf75c5e7ea05fa0c730808ee0b1 Saif-Developer-786 <saifjamadar020@gmail.com> 1791654694 +0530	commit (merge): Implemented Menu
+df4dbde9d5baedf75c5e7ea05fa0c730808ee0b1 7228ddc1358469a9238ec33d0c69faa1412c2dce Saif-Developer-786 <saifjamadar020@gmail.com> 1791661293 +0530	commit: Implemented Add Book Function in my Library
+7228ddc1358469a9238ec33d0c69faa1412c2dce a6b06959fa052b7f729dca5ecb08b5b45d2b5dcb Saif-Developer-786 <saifjamadar020@gmail.com> 1791983426 +0530	commit: Implemented search book and view book function
+a6b06959fa052b7f729dca5ecb08b5b45d2b5dcb 22c6e4f995ef0ba94e25858c9de79d9595fbfa24 Saif <saifjamadar020@gamil.com> 1793475106 +0530	pull origin main: Fast-forward
+22c6e4f995ef0ba94e25858c9de79d9595fbfa24 20773d4069fa57e27cf8a47e94017dddd1f6fd64 Saif Jamadar <saifjamadar020@gamil.com> 1793514006 +0530	commit: created a project
+20773d4069fa57e27cf8a47e94017dddd1f6fd64 e45ec6e5a28fe067e9598fdbb253efe4bad3c40c Saif Jamadar <saifjamadar020@gmail.com> 1793892579 +0530	commit: Api and json file
+e45ec6e5a28fe067e9598fdbb253efe4bad3c40c 2c2fe642dd1c00ce351a9dbbbef5e7827f42ae19 Saif Jamadar <saifjamadar020@gmail.com> 1793900434 +0530	commit: Added Deposit Function to my Banking App
+2c2fe642dd1c00ce351a9dbbbef5e7827f42ae19 e8ffb2814ce0fa70579300408ec6703296095cf6 Saif Jamadar <saifjamadar020@gmail.com> 1797533008 +0530	commit: Added NumPy basics using Jupyter Notebook
+e8ffb2814ce0fa70579300408ec6703296095cf6 4f54c10b0d1bbfbc8e3ed165165a5e5aba56e4f9 Saif Jamadar <saifjamadar020@gmail.com> 1797611503 +0530	commit: Add NumPy basics and Python practice
+4f54c10b0d1bbfbc8e3ed165165a5e5aba56e4f9 daf8ecefee637645f2c29ff1d6383dca056b6383 Saif Jamadar <saifjamadar020@gmail.com> 1797611580 +0530	commit (amend): Add NumPy basics and Python practice
+daf8ecefee637645f2c29ff1d6383dca056b6383 b2182da4b4c791579d209bc36ee4f13b06f38518 Saif Jamadar <saifjamadar020@gmail.com> 1797663972 +0530	commit: NumPy Basics and Foundation Done...
+b2182da4b4c791579d209bc36ee4f13b06f38518 b2182da4b4c791579d209bc36ee4f13b06f38518 Saif Jamadar <saifjamadar020@gmail.com> 1797664838 +0530	rebase (abort): returning to refs/heads/main
+b2182da4b4c791579d209bc36ee4f13b06f38518 b2182da4b4c791579d209bc36ee4f13b06f38518 Saif Jamadar <saifjamadar020@gmail.com> 1797664838 +0530	rebase (abort): returning to refs/heads/main
+b2182da4b4c791579d209bc36ee4f13b06f38518 0000000000000000000000000000000000000000 Saif Jamadar <saifjamadar020@gmail.com> 1797665202 +0530	Branch: renamed refs/heads/main to refs/heads/main
+b2182da4b4c791579d209bc36ee4f13b06f38518 b2182da4b4c791579d209bc36ee4f13b06f38518 Saif Jamadar <saifjamadar020@gmail.com> 1797665202 +0530	Branch: renamed refs/heads/main to refs/heads/main

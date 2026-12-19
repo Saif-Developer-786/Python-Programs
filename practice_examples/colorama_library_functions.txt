@@ -1,0 +1,7 @@
+# Initialize colorama (especially important for Windows compatibility)
+# setting autoreset=True automatically resets the color after every print line
+#init(autoreset=True)
+
+#print(Fore.RED + "This text is red")  # FORE.RED PRINTS THIS TEXT IN RED COLOUR
+#print(Back.GREEN + Fore.BLACK + "Black text on a green background") # BACK.GREEN+FORE.BLACK MAKES THE BACKGROUND GREEN AND THE TEXT IN BLACK COLOUR
+#print(Style.BRIGHT + Fore.BLUE + "This is bright blue text") # STYLE.BRIGHT MAKES THE TEXT INSTYLE LIKE BOLDED TEXT

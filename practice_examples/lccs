@@ -1,0 +1,104 @@
+ Build_projects/.gitignore                          |   5 [32m+[m
+ Build_projects/Banking_App/bank_records.xlsx       | Bin [31m0[m -> [32m5406[m bytes
+ Build_projects/Banking_App/bank_records_1.xlsx     | Bin [31m0[m -> [32m8711[m bytes
+ Build_projects/Banking_App/dummy.py                |  64 [32m+++[m
+ Build_projects/Banking_App/main.py                 | 602 [32m++++++++++++++++++++[m[31m-[m
+ Build_projects/Banking_App/main_copy.py            | 204 [32m+++++++[m
+ Build_projects/Banking_App/self_bank/README.md     |   2 [32m+[m
+ .../Banking_App/self_bank/bank_info.xlsx           | Bin [31m0[m -> [32m6200[m bytes
+ Build_projects/Banking_App/self_bank/lib.py        |  70 [32m+++[m
+ Build_projects/Banking_App/self_bank/main.py       | 536 [32m++++++++++++++++++[m
+ .../Banking_App/self_bank/requirements.txt         |  10 [32m+[m
+ Build_projects/Book_Data.txt                       |   4 [32m+[m
+ .../Build_projects/.vscode/settings.json           |   4 [32m+[m
+ .../Banking_App/.vscode/settings.json              |   4 [32m+[m
+ Build_projects/Build_projects/Banking_App/main.py  |   7 [32m+[m
+ .../Library_Management_System/.gitignore           |   5 [32m+[m
+ .../.vscode/settings.json                          |   4 [32m+[m
+ .../Library_Management_System/Book_Data.txt        |   4 [32m+[m
+ .../Build_projects/.vscode/settings.json           |   4 [32m+[m
+ .../Library_Management_System/Book_Data.txt        |   4 [32m+[m
+ .../__pycache__/main.cpython-314.pyc               | Bin [31m0[m -> [32m4384[m bytes
+ .../Library_Management_System/abc.py               |  14 [32m+[m
+ .../colorama_library_functions.txt                 |   7 [32m+[m
+ .../Library_Management_System/main.py              | 103 [32m++++[m
+ .../Library_Management_System/test.py              |  63 [32m+++[m
+ .../Library_Management_System/Write.csv            | 500 [32m+++++++++++++++++[m
+ .../__pycache__/b.cpython-314.pyc                  | Bin [31m0[m -> [32m577[m bytes
+ .../__pycache__/calender.py                        |   3 [32m+[m
+ .../__pycache__/date_and_time.py                   |   6 [32m+[m
+ .../password_checker_utils.cpython-314.pyc         | Bin [31m0[m -> [32m929[m bytes
+ .../Build_projects/Library_Management_System/a.py  |  18 [32m+[m
+ .../Library_Management_System/abc.py               |  14 [32m+[m
+ .../Build_projects/Library_Management_System/b.py  |   8 [32m+[m
+ .../Build_projects/Library_Management_System/c.py  |   2 [32m+[m
+ .../Library_Management_System/calculation.py       |   7 [32m+[m
+ .../colorama_library_functions.txt                 |   7 [32m+[m
+ .../Library_Management_System/csv_handling.py      |  25 [32m+[m
+ .../Library_Management_System/csv_handling_s.py    |  95 [32m++++[m
+ .../Library_Management_System/csv_writer.py        |  28 [32m+[m
+ .../Library_Management_System/def_function.py      |  16 [32m+[m
+ .../Library_Management_System/error_students.csv   | 200 [32m+++++++[m
+ .../Library_Management_System/file_handling.py     | 145 [32m+++++[m
+ .../Library_Management_System/function_3.py        |  75 [32m+++[m
+ .../function_4_and_error_handling.py               |  36 [32m++[m
+ .../Library_Management_System/function_revision.py | 217 [32m++++++++[m
+ .../Library_Management_System/main.py              | 103 [32m++++[m
+ .../Library_Management_System/otp_generation.py    |   4 [32m+[m
+ .../password_checker_utils.py                      |  19 [32m+[m
+ .../practice_examples/csv_practice.py              |  27 [32m+[m
+ .../practice_examples/students.csv                 | 400 [32m++++++++++++++[m
+ .../Library_Management_System/random_module.py     |  14 [32m+[m
+ .../Library_Management_System/registration.py      |   7 [32m+[m
+ .../Library_Management_System/results.txt          |   3 [32m+[m
+ .../Library_Management_System/saif.py              |   3 [32m+[m
+ .../Library_Management_System/students.csv         | 400 [32m++++++++++++++[m
+ .../Library_Management_System/students_copy.xlsx   | Bin [31m0[m -> [32m8111[m bytes
+ .../Library_Management_System/students_error.csv   |   1 [32m+[m
+ .../students_excel_practice.xlsx                   | Bin [31m0[m -> [32m13809[m bytes
+ .../Library_Management_System/students_sample.csv  |  21 [32m+[m
+ .../Library_Management_System/test.py              |  63 [32m+++[m
+ Build_projects/Gen_Ai/google_gemini/.env           |   2 [32m+[m
+ Build_projects/Training_Python_Beginner            |   1 [32m+[m
+ Build_projects/Write.csv                           | 500 [32m+++++++++++++++++[m
+ Build_projects/__pycache__/b.cpython-314.pyc       | Bin [31m0[m -> [32m577[m bytes
+ Build_projects/__pycache__/calender.py             |   3 [32m+[m
+ Build_projects/__pycache__/date_and_time.py        |   6 [32m+[m
+ .../password_checker_utils.cpython-314.pyc         | Bin [31m0[m -> [32m929[m bytes
+ Build_projects/a.py                                |  18 [32m+[m
+ Build_projects/abc.py                              |  14 [32m+[m
+ Build_projects/b.py                                |   8 [32m+[m
+ Build_projects/c.py                                |   2 [32m+[m
+ Build_projects/calculation.py                      |   7 [32m+[m
+ Build_projects/colorama_library_functions.txt      |   7 [32m+[m
+ Build_projects/csv_handling.py                     |  25 [32m+[m
+ Build_projects/csv_handling_s.py                   |  95 [32m++++[m
+ Build_projects/csv_writer.py                       |  28 [32m+[m
+ Build_projects/def_function.py                     |  16 [32m+[m
+ Build_projects/error_students.csv                  | 200 [32m+++++++[m
+ Build_projects/file_handling.py                    | 145 [32m+++++[m
+ Build_projects/function_3.py                       |  75 [32m+++[m
+ Build_projects/function_4_and_error_handling.py    |  36 [32m++[m
+ Build_projects/function_revision.py                | 217 [32m++++++++[m
+ Build_projects/main.py                             | 103 [32m++++[m
+ Build_projects/otp_generation.py                   |   4 [32m+[m
+ Build_projects/password_checker_utils.py           |  19 [32m+[m
+ Build_projects/practice_examples/csv_practice.py   |  27 [32m+[m
+ Build_projects/practice_examples/students.csv      | 400 [32m++++++++++++++[m
+ Build_projects/random_module.py                    |  14 [32m+[m
+ Build_projects/registration.py                     |   7 [32m+[m
+ Build_projects/results.txt                         |   3 [32m+[m
+ Build_projects/saif.py                             |   3 [32m+[m
+ Build_projects/students.csv                        | 400 [32m++++++++++++++[m
+ Build_projects/students_copy.xlsx                  | Bin [31m0[m -> [32m13930[m bytes
+ Build_projects/students_error.csv                  |   1 [32m+[m
+ Build_projects/students_excel_practice.xlsx        | Bin [31m0[m -> [32m13809[m bytes
+ Build_projects/students_sample.csv                 |  21 [32m+[m
+ Build_projects/test.py                             |  63 [32m+++[m
+ Coding_Journey_Recovered                           |   1 [32m+[m
+ .../NumPy_Basics-checkpoint.ipynb                  | 277 [32m++++++++++[m
+ NumPy/.ipynb_checkpoints/p1-checkpoint.py          |   7 [32m+[m
+ NumPy/.vscode/settings.json                        |   4 [32m+[m
+ NumPy/NumPy_Basics.ipynb                           | 277 [32m++++++++++[m
+ NumPy/p1.py                                        |   7 [32m+[m
+ 103 files changed, 7226 insertions(+), 4 deletions(-)

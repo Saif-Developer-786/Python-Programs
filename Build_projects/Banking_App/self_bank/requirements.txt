@@ -1,0 +1,10 @@
+LIBRARIES THAT  MUST INSTALLL
+
+openpyxl
+rich
+pyfiglet for bank baner....
+emoji 
+getpass for password hiding
+pwinput for password hiding
+uuid for transaction id
+datetime for date and time
