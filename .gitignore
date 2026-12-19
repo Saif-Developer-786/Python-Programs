@@ -1,2 +1,9 @@
 Build_projects/Travel_Assistant/ 
 .env 
+.git_old/
+Training_Python_Beginner/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
